@@ -1,6 +1,6 @@
 # Hi there, I'm Gabriel Senra 👋
 
-I'm a Full Stack Developer (JavaScript & PHP) who is always learning. Since 2019 I've been building web applications end to end, from API to user interface, with a focus on clean code, solid architecture and delivering real value.
+I'm a Full Stack Developer (JavaScript & PHP) who is always learning. Working in IT since 2016 and as a developer since 2024, I build web applications end to end, from API to user interface, with a focus on clean code, solid architecture and delivering real value.
 
 ### 🛠️ Tech stack
 
