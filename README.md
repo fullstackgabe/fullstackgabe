@@ -23,6 +23,7 @@ I'm a Full Stack Developer (JavaScript & PHP) who is always learning. Since 2019
 | [**Pladim**](https://pladim.vercel.app) | Weekly planner with daily priorities, points and Google Calendar reminders | Vue 3 · TypeScript |
 | [**Ned**](https://nedassistente.vercel.app) | AI financial assistant that logs your expenses from text, voice or a receipt photo | Vue 3 · TypeScript · AI |
 | [**Mia**](https://miasecretaria.vercel.app) | AI assistant that schedules your appointments and reminds you on WhatsApp | Vue 3 · TypeScript · AI |
+| [**CheckTécnico**](https://github.com/fullstackgabe/checktecnico) · my first freelance | Fiber optic installation checklist for ISP technicians: photos, location and PDF report | React Native · Expo · TypeScript |
 
 ### 📫 Get in touch
 
