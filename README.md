@@ -5,7 +5,7 @@ I'm a Full Stack Developer (JavaScript & PHP) who is always learning. Working in
 ### 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,php,nodejs,laravel,react,vue,postgres,mysql,aws,docker,githubactions&perline=12" alt="JavaScript, TypeScript, PHP, Node.js, Laravel, React, Vue, PostgreSQL, MySQL, AWS, Docker, GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=js,ts,php,nodejs,laravel,react,vue,postgres,mysql,aws,docker&perline=11" alt="JavaScript, TypeScript, PHP, Node.js, Laravel, React, Vue, PostgreSQL, MySQL, AWS, Docker" />
 </p>
 
 - **Languages:** JavaScript, TypeScript, PHP 8+
