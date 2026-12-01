@@ -14,7 +14,7 @@ I'm a Full Stack Developer (JavaScript & PHP) who is always learning. Working in
 - **Databases:** PostgreSQL, MySQL
 - **Cloud & DevOps:** AWS (Lambda, S3, SQS, RDS, DynamoDB, API Gateway), Docker, CI/CD (GitHub Actions)
 - **Testing:** Vitest, Pest
-- **Also:** AI integration (LLMs), REST APIs, NestJS, TypeORM, Clean Code, SOLID, Design Patterns
+- **Additional skills:** AI integration (LLMs), REST APIs, NestJS, TypeORM, Clean Code, SOLID, Design Patterns, Git, OAuth2, JWT, WebSockets, MongoDB, Redis, Tailwind CSS, Bootstrap, Jest, PHPUnit
 
 ### 🚀 Featured projects
 
