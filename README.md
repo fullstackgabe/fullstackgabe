@@ -11,5 +11,5 @@ Working in IT since 2016 and as a software engineer since 2024
 
 ### 🎮 My games
 
-- [**Desert Hordes**](https://fullstackgabe.itch.io/hordas-do-deserto): survive 10 hordes of mummies and face Anubis, playable in the browser
+- [**Desert Hordes**](https://fullstackgabe.itch.io/desert-hordes): survive 10 hordes of mummies and face Anubis, playable in the browser
 - [**The Last Wall**](https://fullstackgabe.itch.io/a-ultima-muralha): build towers, command the hero and hold the last wall against the dead, playable in the browser
