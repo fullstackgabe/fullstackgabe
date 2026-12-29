@@ -1,6 +1,7 @@
 # Hi there, I'm Gabriel Senra 👋
 
-I'm a Full Stack Software Engineer from Brazil 🇧🇷 Working in IT since 2016 and as a software engineer since 2024, I build web apps and games end to end, from the idea to production.
+I'm a Full Stack Software Engineer from Brazil 🇧🇷 
+Working in IT since 2016 and as a software engineer since 2024
 
 ### 🚀 My products
 
